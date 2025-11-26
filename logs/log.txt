@@ -1,0 +1,6 @@
+2025/11/18 15:38:04 main.go:73: === ExcelOperator Started ===
+2025/11/18 15:38:04 main.go:74: Executable path: C:\Users\P3Ultra\OneDrive\Martin\GoProjects\als\app\excelOperator\excelOperator.exe
+2025/11/18 15:38:04 main.go:75: Executable directory: C:\Users\P3Ultra\OneDrive\Martin\GoProjects\als\app\excelOperator
+2025/11/18 15:38:04 main.go:76: Working directory: .
+2025/11/18 15:38:04 main.go:77: Development mode: false
+2025/11/18 15:38:04 main.go:85: Error: Excel file path is required. Use: excelOperator.exe -excel "path\to\file.xlsx"
